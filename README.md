@@ -84,15 +84,6 @@ The cassette holds "Do Ghari Baitho" by Mohammed Rafi, and never anything else. 
 
 **Through Spotify**, listeners signed in to Spotify usually hear the whole song, and others a short preview. Spotify gives other sites no volume or mute, so those keys stay blank.
 
-### Permission
-
-The recording and the song belong to other people, and even a short excerpt needs their permission on a public site. No country's rule sets a number of seconds that is free. `docs/licence-request.md` is a letter you can send. Once you have written permission for both the recording and the composition:
-
-1. Fill in `song.licence.json`: `holder`, `reference`, `site` and `until` (a date like `2027-12-31`).
-2. Delete the last line of `.gitignore`, which holds back the excerpt.
-3. Commit both, with `public/audio/do-ghari-betho-excerpt.mp3`, and push.
-
-If something is missing, the build stops and says what. After the `until` date, the next deployment goes back to Spotify.
 
 ### The radio: Mehfil e Gham
 
