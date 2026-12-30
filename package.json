@@ -1,0 +1,45 @@
+{
+  "name": "raakh",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Raakh: a quiet place to write a letter, choose a song, and let it go.",
+  "author": "Izza Eiman",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "predev": "node scripts/song.ts prepare",
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "npx serve out",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test \"tests/*.test.ts\"",
+    "prebuild": "node scripts/song.ts prepare",
+    "postbuild": "node scripts/song.ts"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.1",
+    "@fontsource/cormorant-garamond": "^6.0.1",
+    "@fontsource/eb-garamond": "^6.0.1",
+    "@fontsource/homemade-apple": "^6.0.0",
+    "@fontsource/la-belle-aurore": "^6.0.0",
+    "@fontsource/libre-baskerville": "^6.0.1",
+    "@fontsource/noto-nastaliq-urdu": "^6.0.0",
+    "@fontsource/reenie-beanie": "^6.0.0",
+    "@fontsource/special-elite": "^6.0.0",
+    "framer-motion": "^15.0.3",
+    "gsap": "^3.15.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2"
+  }
+}
